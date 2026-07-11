@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sara 777</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#f2fbfb,#edf6f5);
+min-height:100vh;
+overflow-x:hidden;
+color:#111;
+}
+
+/* MAIN */
+
+.container{
+max-width:520px;
+margin:auto;
+padding:28px 18px 150px;
+}
+
+/* LOGO */
+
+.logo-box{
+text-align:center;
+}
+
+.logo{
+width:100px;
+height:100px;
+margin:auto;
+border-radius:24px;
+overflow:hidden;
+background:#fff;
+border:3px solid #00889b;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.logo img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.title{
+font-size:34px;
+font-weight:800;
+margin-top:18px;
+color:#ff9900;
+letter-spacing:1px;
+}
+
+.downloads{
+font-size:13px;
+font-weight:600;
+margin-top:8px;
+color:#555;
+}
+
+.main-head{
+font-size:20px;
+font-weight:700;
+margin-top:20px;
+line-height:1.6;
+text-align:center;
+}
+
+.subtext{
+font-size:16px;
+line-height:1.8;
+margin-top:16px;
+text-align:center;
+font-weight:500;
+}
+
+/* BUTTON */
+
+.main-btn{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+width:100%;
+padding:18px;
+border-radius:18px;
+margin-top:28px;
+text-decoration:none;
+font-size:18px;
+font-weight:700;
+background:linear-gradient(135deg,#007f92,#00a5c0);
+color:white;
+box-shadow:0 10px 30px rgba(0,127,146,.25);
+transition:.3s;
+}
+
+.main-btn:hover{
+transform:translateY(-4px);
+}
+
+/* CARD */
+
+.card{
+background:white;
+margin-top:28px;
+padding:28px;
+border-radius:28px;
+box-shadow:0 10px 35px rgba(0,0,0,.08);
+border:1px solid rgba(0,0,0,.05);
+}
+
+.card-title{
+font-size:22px;
+font-weight:800;
+text-align:center;
+margin-bottom:22px;
+color:#003f5c;
+}
+
+.features{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.feature{
+font-size:16px;
+font-weight:500;
+line-height:1.6;
+}
+
+.small-btn{
+display:inline-block;
+padding:14px 22px;
+background:#fff4d7;
+border:2px solid #ffcc4d;
+border-radius:40px;
+margin-top:28px;
+font-weight:700;
+font-size:15px;
+color:#bb6a00;
+text-decoration:none;
+}
+
+.verify{
+margin-top:24px;
+font-size:14px;
+font-weight:600;
+text-align:center;
+color:#4b5563;
+}
+
+/* OFFER */
+
+.offer-box{
+background:#fff9ec;
+}
+
+.offer-title{
+font-size:21px;
+font-weight:800;
+text-align:center;
+margin-bottom:20px;
+color:#ff6600;
+}
+
+.offer-text{
+font-size:15px;
+line-height:2;
+text-align:center;
+font-weight:500;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+font-size:12px;
+margin-top:24px;
+color:#888;
+padding-bottom:10px;
+}
+
+/* FIXED DOWNLOAD BAR */
+
+.fixed-bar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+padding:18px 20px;
+background:rgba(0,0,0,.10);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:center;
+z-index:999;
+}
+
+.fixed-btn{
+position:relative;
+width:100%;
+max-width:520px;
+overflow:hidden;
+background:linear-gradient(135deg,#ff9800,#ff5e00);
+padding:18px 24px;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:16px;
+text-decoration:none;
+box-shadow:
+0 12px 35px rgba(255,94,0,.35),
+0 0 25px rgba(255,152,0,.25);
+transition:.3s;
+animation:pulse 2s infinite;
+}
+
+.fixed-btn:hover{
+transform:translateY(-3px);
+}
+
+.btn-glow{
+position:absolute;
+top:0;
+left:-120%;
+width:80%;
+height:100%;
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.35),
+transparent
+);
+transform:skewX(-20deg);
+animation:shine 3s infinite;
+}
+
+@keyframes shine{
+100%{
+left:140%;
+}
+}
+
+.btn-icon{
+width:54px;
+height:54px;
+border-radius:16px;
+background:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+font-weight:800;
+color:#ff5e00;
+flex-shrink:0;
+box-shadow:0 5px 18px rgba(0,0,0,.15);
+}
+
+.btn-text{
+display:flex;
+flex-direction:column;
+line-height:1.2;
+}
+
+.btn-text span{
+font-size:20px;
+font-weight:800;
+color:white;
+letter-spacing:.5px;
+}
+
+.btn-text small{
+font-size:12px;
+font-weight:600;
+color:#fff3d1;
+margin-top:4px;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.02);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.title{
+font-size:28px;
+}
+
+.main-head{
+font-size:18px;
+}
+
+.subtext{
+font-size:15px;
+}
+
+.card{
+padding:22px;
+}
+
+.card-title{
+font-size:19px;
+}
+
+.feature{
+font-size:15px;
+}
+
+.fixed-btn{
+padding:16px 18px;
+gap:12px;
+border-radius:18px;
+}
+
+.btn-icon{
+width:48px;
+height:48px;
+font-size:22px;
+}
+
+.btn-text span{
+font-size:16px;
+}
+
+.btn-text small{
+font-size:11px;
+}
+
+}
+
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '
+3253200288221496');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3253200288221496&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LOGO -->
+
+<div class="logo-box">
+
+<div class="logo">
+<img src="logo.jpeg" alt="sara7 logo">
+</div>
+
+<div class="title">
+Sara 777
+</div>
+
+<div class="downloads">
+⭐ 967K+ DOWNLOADS ⭐
+</div>
+
+<div class="main-head">
+India’s No.1 Online sara777 Matka Application 🇮🇳
+</div>
+
+<div class="subtext">
+India का सबसे पुराना, सबसे भरोसेमंद और सबसे ज्यादा खेला जाने वाला sara777 Matka App! 🇮🇳
+</div>
+
+<a class="main-btn"
+href="sara7.apk" download onclick="fbq('track','Download');fbq('trackCustom','APK_Download');">
+
+📲 Install App Now
+
+</a>
+
+</div>
+
+<!-- FEATURES -->
+
+<div class="card">
+
+<div class="card-title">
+🔥 SARA 777 Exclusive Features 🔥
+</div>
+
+<div class="features">
+
+<div class="feature">☑️ Minimum Deposit – ₹300</div>
+
+<div class="feature">💞 Minimum Withdrawal – ₹1000</div>
+
+<div class="feature">🕛 24/7 Instant Withdrawal</div>
+
+<div class="feature">🎰 All Market Games Available</div>
+
+<div class="feature">🔒 100% Safe & Secure Platform</div>
+
+<div class="feature">💳 Auto Deposit & Auto Withdrawal</div>
+
+<div class="feature">📈 Live Matka Updates</div>
+
+<div class="feature">📊 Real-Time Results</div>
+
+<div class="feature">💯 100% Trusted & Genuine</div>
+
+<div class="feature">💸 All Day Withdrawal System</div>
+
+<div class="feature">✅ 100% Honesty & Transparency</div>
+
+<div class="feature">🇮🇳 sara777 Fully Online Matka</div>
+
+</div>
+
+<a class="small-btn"
+href="sara7.apk" download onclick="fbq('track','Download');fbq('trackCustom','APK_Download');">
+
+
+</a>
+
+<div class="verify">
+✅ 100% Verified App • Trusted by 9.6 Lakh+ Users
+</div>
+
+</div>
+
+<!-- OFFER -->
+
+<div class="card offer-box">
+
+<div class="offer-title">
+💥 Daily Offers & Fast Payments 💥
+</div>
+
+<div class="offer-text">
+
+💰 Instant Payment System | 💳 Auto Withdrawal | 🕛 24×7 Support Available | 📱 Multiple Payment Methods (Paytm, GPay, PhonePe)
+
+<br><br>
+
+🎁 Daily Bonus & Referral Rewards — Invite Friends & Earn More!
+
+<br><br>
+
+📲 Download Now and Start Playing SARA 777 MTK App Today!
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+© 2025 SARA 777 | All Rights Reserved | Trusted Gaming Platform
+</div>
+
+</div>
+
+<!-- FIXED DOWNLOAD BUTTON -->
+
+<div class="fixed-bar">
+
+<a class="fixed-btn"
+href="sara7.apk" download onclick="fbq('track','Download');fbq('trackCustom','APK_Download');">
+
+<div class="btn-glow"></div>
+
+<div class="btn-icon">
+⬇
+</div>
+
+<div class="btn-text">
+<span>DOWNLOAD APP NOW</span>
+<small>SARA 777 Official App</small>
+</div>
+
+</a>
+
+</div>
+
+</body>
+</html>
